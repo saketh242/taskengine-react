@@ -1,0 +1,71 @@
+header  {
+    border-radius: 6px;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+    width: 90vw;
+
+}
+
+.logoImg {
+    width: 180px;
+    margin: 0;
+    padding: 0;
+
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav {
+    margin: 2rem;
+    padding: 1rem;
+    border-radius: 6px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.themeSelector {
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 1pt solid grey;
+  transition: transform 0.2s ease;   
+}
+
+.themeSelector.selected {
+  transform: scale(1.4);     
+}
+
+.themeBox {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.light {
+    background-color: white;
+}
+
+.dark {
+    background-color: #313647;
+}
+
+.gOne {
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+}
+
+.gTwo {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+.gThree {
+    background: linear-gradient(135deg, #00f5ff, #007bff, #001aff);
+}
+
+
+

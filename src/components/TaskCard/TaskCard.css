@@ -1,0 +1,45 @@
+.taskCard {
+    padding: 0.5rem 0.5rem 0 0.5rem;
+    border: 4pt solid #CBDCEB;
+    border-radius: 6px;
+    width: 400px;
+    height: 60px;
+}
+
+.taskTitle {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #132440;
+}
+
+.innerTaskCard {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.iconEmoji {
+    margin: 0 5px 0 5px;
+    font-size: 1.3rem;
+}
+
+.edit {
+    color: #41A67E;
+}
+
+.delete {
+    color: #BF124D;
+}
+
+.dateTime {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.dateTime p {
+    font-size: 0.9rem;
+    color: #758A93;
+    margin-bottom: 0;
+}
